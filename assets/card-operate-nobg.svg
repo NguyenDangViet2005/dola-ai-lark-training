@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 220" fill="none">
+  <defs>
+    <linearGradient id="gMain" x1="40" y1="30" x2="210" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8B0FF"/>
+      <stop offset="55%" stop-color="#9674FA"/>
+      <stop offset="100%" stop-color="#6F4EE8"/>
+    </linearGradient>
+    <linearGradient id="gGlass" x1="30" y1="20" x2="200" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#E5DAFF" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="gBolt" x1="120" y1="40" x2="170" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#B99AFF"/>
+      <stop offset="100%" stop-color="#7C5CFA"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="10" stdDeviation="9" flood-color="#7C5CFA" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <!-- Connecting flow arc -->
+  <path d="M52 152 C52 72, 206 72, 206 152" stroke="#C5B0FF" stroke-width="6" stroke-linecap="round" stroke-dasharray="1 0"/>
+  <!-- Left glass node -->
+  <g filter="url(#softShadow)">
+    <rect x="24" y="128" width="54" height="54" rx="16" fill="url(#gGlass)" stroke="#D4C2FF" stroke-width="2"/>
+    <circle cx="51" cy="155" r="11" fill="url(#gMain)"/>
+  </g>
+  <!-- Right glass node -->
+  <g filter="url(#softShadow)">
+    <rect x="182" y="128" width="54" height="54" rx="16" fill="url(#gGlass)" stroke="#D4C2FF" stroke-width="2"/>
+    <path d="M201 155 L207 161 L219 149" stroke="#7C5CFA" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Center 3D soft-clay gear + lightning badge -->
+  <g filter="url(#softShadow)">
+    <circle cx="130" cy="102" r="56" fill="url(#gGlass)" stroke="#D5C4FF" stroke-width="2.5"/>
+    <circle cx="130" cy="102" r="40" fill="url(#gMain)"/>
+    <path d="M136 74 L114 106 H129 L123 131 L147 98 H132 L136 74 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

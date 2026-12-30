@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Training nội bộ · Dola AI trong Lark</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="slide-deck" id="deck" aria-label="Training Dola AI trong Lark">
+  <div class="brand-chrome">
+    <div class="brand-lockup">
+      <img src="assets/lark-logo.png" alt="Lark">
+      <span>Lark</span>
+      <span class="x-sep">×</span>
+      <img class="dola-mark" src="assets/dola-logo.png" alt="Dola AI">
+      <span>Dola AI</span>
+    </div>
+    <div class="section-pill" id="sectionPill">Giới thiệu</div>
+  </div>
+
+  <!-- SLIDE 01: COVER ONLY -->
+  <section class="slide cover cover-pure active" id="slide-1" data-section="Giới thiệu" aria-label="Slide 1 trên 12" aria-hidden="false">
+    <div class="cover-main">
+      <div class="cover-copy">
+        <div class="eyebrow anim d1">Chia sẻ nội bộ · Dola AI trong Lark</div>
+        <h1 class="anim d2">Trợ lý AI nằm sẵn<br><span class="accent">ngay nơi làm việc</span></h1>
+        <p class="anim d3">Dola là trợ lý AI tích hợp trực tiếp trong Lark. Bạn có thể trò chuyện bằng tiếng Việt tự nhiên để nhờ đọc tài liệu, tóm tắt họp, soạn bản nháp và sắp xếp đầu việc hàng ngày.</p>
+        <div class="cover-pill-row anim d4">
+          <span class="tag">Lark × Dola AI</span>
+          <span class="tag blue">Ứng dụng thực tế hàng ngày</span>
+          <span class="tag mint">25 – 30 phút</span>
+        </div>
+      </div>
+      <div class="cover-art anim d3">
+        <div class="cover-orbit">
+          <img src="assets/dola-logo.png" alt="Logo Dola AI">
+          <div class="cover-lark"><img src="assets/lark-logo.png" alt="Logo Lark"></div>
+          <span class="orbit-label top">Chat · Docs · Base · Meetings</span>
+          <span class="orbit-label bottom">Ask · Create · Build · Operate</span>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">01 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 02: AGENDA -->
+  <section class="slide" id="slide-2" data-section="Nội dung buổi chia sẻ" aria-label="Slide 2 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Tóm tắt nội dung</div>
+      <h2>Hôm nay mình sẽ đi qua 4 phần chính</h2>
+    </header>
+    <div class="slide-body agenda-grid">
+      <article class="agenda-card anim d2">
+        <div class="agenda-num-tile">01</div>
+        <div class="agenda-copy">
+          <span class="num">Phần 1</span>
+          <h3>Làm quen &amp; So sánh</h3>
+          <p>Dola trong Lark khác gì ChatGPT / Claude bên ngoài, mở ở đâu và đọc được những nguồn nào.</p>
+        </div>
+      </article>
+      <article class="agenda-card anim d3">
+        <div class="agenda-num-tile">02</div>
+        <div class="agenda-copy">
+          <span class="num">Phần 2</span>
+          <h3>4 tính năng cốt lõi &amp; Demo</h3>
+          <p>Ask · Create · Build · Operate, xem video demo thực tế và ứng dụng theo nhiều vai trò công việc.</p>
+        </div>
+      </article>
+      <article class="agenda-card anim d4">
+        <div class="agenda-num-tile">03</div>
+        <div class="agenda-copy">
+          <span class="num">Phần 3</span>
+          <h3>Cách ra lệnh &amp; Bảo mật</h3>
+          <p>Công thức 3 ý để Dola trả lời đúng ý ngay lần đầu và nguyên tắc phân quyền dữ liệu trong Lark.</p>
+        </div>
+      </article>
+      <article class="agenda-card anim d5">
+        <div class="agenda-num-tile">04</div>
+        <div class="agenda-copy">
+          <span class="num">Phần 4</span>
+          <h3>Tự động hóa &amp; Kiểm chứng</h3>
+          <p>Khi nào nên dùng tự động hóa, 4 điểm cần rà nhanh trước khi dùng và trao đổi mở (Q&amp;A).</p>
+        </div>
+      </article>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">02 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 03: COMPARISON WITH LARGER LOGOS -->
+  <section class="slide" id="slide-3" data-section="Phần 1 · Làm quen" aria-label="Slide 3 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">So sánh nhanh · Cùng một việc: lập danh sách đầu việc sau họp</div>
+      <h2>Dùng Dola trong Lark khác gì AI bên ngoài?</h2>
+    </header>
+    <div class="slide-body stack">
+      <div class="comparison">
+        <div class="compare-side anim d2">
+          <div>
+            <div class="compare-label" style="text-align:center;">AI dùng riêng bên ngoài</div>
+            <div class="ai-brand-strip">
+              <img src="assets/chatgpt-logo.svg" alt="ChatGPT" title="ChatGPT">
+              <img src="assets/claude-logo.svg" alt="Claude" title="Claude">
+            </div>
+          </div>
+          <div class="journey">
+            <span>Mở biên bản</span><i>→</i>
+            <span>Copy-paste sang AI</span><i>→</i>
+            <span>Đọc lại</span><i>→</i>
+            <span>Tự tạo từng task</span>
+          </div>
+          <div class="compare-list">
+            <p><strong>Thủ công hai đầu:</strong> Phải gom ngữ cảnh dán vào rồi lại chép kết quả ngược về Lark.</p>
+            <p><strong>Dễ đứt mạch:</strong> Khi tài liệu hoặc cuộc trao đổi cập nhật, phải copy dán lại từ đầu.</p>
+          </div>
+          <div class="compare-end">Rất tốt cho việc tra cứu chung, nhưng thêm nhiều bước trung gian khi làm việc nhóm trên Lark.</div>
+        </div>
+        <div class="compare-side after anim d3">
+          <div>
+            <div class="compare-label" style="text-align:center;">Tích hợp sẵn trong không gian làm việc</div>
+            <div class="ai-brand-strip">
+              <img class="dola-logo" src="assets/dola-logo.png" alt="Dola AI" title="Dola AI">
+              <span class="ai-brand-sep">×</span>
+              <img src="assets/lark-logo.png" alt="Lark" title="Lark">
+            </div>
+          </div>
+          <div class="journey">
+            <span>Chọn biên bản Docs</span><i>→</i>
+            <span>Rà danh sách nháp</span><i>→</i>
+            <span>Tạo task ngay trong Lark</span>
+          </div>
+          <div class="compare-list">
+            <p><strong>Đọc trực tiếp nguồn:</strong> Trỏ thẳng vào biên bản, bảng Base hay nhóm chat, không cần copy-paste.</p>
+            <p><strong>Tôn trọng phân quyền:</strong> Dola chỉ truy cập được những nội dung mà tài khoản bạn có quyền xem.</p>
+          </div>
+          <div class="compare-end">Tiết kiệm công nhất ở hai khâu: đưa thông tin vào và chuyển đầu việc về đúng chỗ.</div>
+        </div>
+      </div>
+      <div class="takeaway anim d4">Không cần bỏ ChatGPT hay Claude — nhưng với mọi việc đang nằm sẵn trên Lark, Dola giúp cắt gọn bước chuyển qua chuyển lại.</div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">03 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 04: 4 SURFACES -->
+  <section class="slide" id="slide-4" data-section="Phần 1 · Làm quen" aria-label="Slide 4 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">4 điểm chạm quen thuộc</div>
+      <h2>Mở Dola ở đâu &amp; Dola đọc được gì trong Lark?</h2>
+    </header>
+    <div class="slide-body split wide-left">
+      <div class="stack" style="justify-content:space-between;">
+        <div class="surface-grid anim d2" style="flex:1;">
+          <div class="surface-item">
+            <div class="surface-head"><div class="surface-icon">💬</div><span class="tag">Chat · Messenger</span></div>
+            <h3>Tóm tắt luồng trao đổi</h3>
+            <p>Đỡ phải lội hàng chục tin nhắn để nắm chuyện gì đang diễn ra và ai đang chờ ai.</p>
+            <div class="open-where"><strong>Mở tại:</strong> Thanh bên trái (icon Dola) hoặc ghim chat / gõ <strong>@Dola</strong></div>
+          </div>
+          <div class="surface-item">
+            <div class="surface-head"><div class="surface-icon blue">📄</div><span class="tag blue">Docs · Tài liệu</span></div>
+            <h3>Đọc &amp; soạn tài liệu</h3>
+            <p>Rút ý chính từ brief, biên bản hoặc viết nhanh bản nháp ngay trong trang Docs.</p>
+            <div class="open-where"><strong>Mở tại:</strong> Nút <strong>Ask Dola</strong>, bôi đen chữ hoặc gõ phím <strong>/</strong></div>
+          </div>
+          <div class="surface-item">
+            <div class="surface-head"><div class="surface-icon mint">🎥</div><span class="tag mint">Meetings · Cuộc họp</span></div>
+            <h3>Ghi chú họp tự động</h3>
+            <p>Tự động tóm tắt nội dung cuộc họp theo chủ đề và lọc ra danh sách đầu việc.</p>
+            <div class="open-where"><strong>Mở tại:</strong> Bật <strong>AI Notes</strong> khi họp hoặc mở lại <strong>Lark Minutes</strong></div>
+          </div>
+          <div class="surface-item">
+            <div class="surface-head"><div class="surface-icon amber">📊</div><span class="tag amber">Base · Bảng dữ liệu</span></div>
+            <h3>Đọc &amp; lọc bảng theo dõi</h3>
+            <p>Tra cứu trạng thái, phát hiện dòng bất thường và giải thích xu hướng số liệu.</p>
+            <div class="open-where"><strong>Mở tại:</strong> Nút <strong>Base AI</strong> trên thanh công cụ hoặc cột <strong>AI Shortcut</strong></div>
+          </div>
+        </div>
+        <div class="takeaway anim d3">Tất cả đều mở ngay trong giao diện Lark quen thuộc (Lark v8.7+) — không phải cài thêm app ngoài.</div>
+      </div>
+      <figure class="figure anim d3" style="background:#f4eeff;">
+        <img src="assets/dola-ai-hub.jpg" alt="Kết nối Chat, Docs, Meetings và Base vào trợ lý Dola AI trung tâm" style="object-fit:contain;background:#f4eeff;">
+        <figcaption><b>Một trợ lý, nhiều nguồn ngữ cảnh:</b> Mở Dola đúng chỗ bạn đang làm việc để hỏi và tổng hợp ngay.</figcaption>
+      </figure>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">04 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 05: 4 CORE PILLARS (EACH CARD HAS ITS OWN IMAGE) -->
+  <section class="slide" id="slide-5" data-section="Phần 2 · 4 tính năng cốt lõi" aria-label="Slide 5 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">4 tính năng cốt lõi của Dola AI</div>
+      <h2>Không chỉ hỏi đáp: Ask · Create · Build · Operate</h2>
+    </header>
+    <div class="slide-body grid-4">
+      <article class="visual-card nobg-media anim d2">
+        <div class="visual-card-media"><img src="assets/card-ask-nobg.png" alt="Minh họa Ask - Hỏi và Tra cứu"></div>
+        <div class="visual-card-body">
+          <span class="tag">01 · Hỏi &amp; Tra cứu</span>
+          <h3>Ask</h3>
+          <p>Tìm nhanh quy trình (SOP), biên bản họp và tiến độ dự án ngay trên Chat, Docs và Wiki.</p>
+          <div class="visual-card-foot">VD: “Tóm tắt các điểm đã chốt tuần trước.”</div>
+        </div>
+      </article>
+      <article class="visual-card nobg-media anim d3">
+        <div class="visual-card-media"><img src="assets/card-create-nobg.png" alt="Minh họa Create - Tạo nội dung"></div>
+        <div class="visual-card-body">
+          <span class="tag blue">02 · Tạo nội dung</span>
+          <h3>Create</h3>
+          <p>Dùng dữ liệu nội bộ để soạn nhanh báo cáo, email, tài liệu hướng dẫn hoặc khung slide.</p>
+          <div class="visual-card-foot">VD: “Từ brief này, soạn dàn ý báo cáo 5 phút.”</div>
+        </div>
+      </article>
+      <article class="visual-card nobg-media anim d4">
+        <div class="visual-card-media"><img src="assets/card-build-nobg.png" alt="Minh họa Build - Xây công cụ"></div>
+        <div class="visual-card-body">
+          <span class="tag mint">03 · Xây công cụ</span>
+          <h3>Build</h3>
+          <p>Thiết lập nhanh bảng quản lý trên Lark Base, biểu mẫu hoặc dashboard theo dõi cho đội.</p>
+          <div class="visual-card-foot">VD: “Dựng bảng Base theo dõi tiến độ &amp; tồn kho.”</div>
+        </div>
+      </article>
+      <article class="visual-card nobg-media anim d5">
+        <div class="visual-card-media"><img src="assets/card-operate-nobg.svg" alt="Minh họa Operate - Vận hành và Thực thi"></div>
+        <div class="visual-card-body">
+          <span class="tag amber">04 · Vận hành &amp; Thực thi</span>
+          <h3>Operate</h3>
+          <p>Xử lý tác vụ lặp lại nhiều bước: lọc dữ liệu định kỳ, cập nhật trạng thái và gửi bản tin.</p>
+          <div class="visual-card-foot">VD: “Mỗi sáng lọc mã dưới ngưỡng tồn &amp; báo trực.”</div>
+        </div>
+      </article>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">05 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 06: 42-SECOND MANUAL-PLAY UNIVERSAL OFFICE DEMO IN LARK DOCS -->
+  <section class="slide" id="slide-6" data-section="Phần 2 · Demo thực tế" aria-label="Slide 6 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Demo thực tế 42 giây · Tình huống phổ thông ai cũng gặp</div>
+      <h2>Từ ghi chú họp dài → Tóm tắt, Thông báo &amp; Giao việc</h2>
+    </header>
+    <div class="slide-body split" style="grid-template-columns: 0.52fr 1.48fr; gap: 26px;">
+      <div class="stack anim d2" style="justify-content:space-between;">
+        <div class="rows" style="gap:14px;">
+          <div class="row-card" data-demo-step="1">
+            <span class="num">01</span>
+            <div><h3>Gom ý chính từ ghi chú dài</h3><p>Mở <strong>Ask Dola</strong> ngay trong Lark Docs để rút gọn 1 trang ghi chú thành 3 mục rõ ràng + điểm còn thiếu.</p></div>
+          </div>
+          <div class="row-card" data-demo-step="2">
+            <span class="num">02</span>
+            <div><h3>Soạn thông báo gửi công ty</h3><p>Hỏi nối tiếp để Dola nháp luôn bài thông báo lịch sự từ đúng thông tin đã chốt.</p></div>
+          </div>
+          <div class="row-card" data-demo-step="3">
+            <span class="num">03</span>
+            <div><h3>Tạo bảng phân công &amp; Task</h3><p>Chuyển các đầu việc còn lại thành bảng rõ người, rõ hạn và bấm tạo thẳng trong Lark.</p></div>
+          </div>
+        </div>
+        <div class="takeaway" style="padding:13px 16px;font-size:15px;">Bấm <strong>▶ Phát demo</strong> để bắt đầu (không tự chạy), hoặc bấm bước 01–03.</div>
+      </div>
+
+      <div class="demo-player anim d3" id="dolaDemo">
+        <div class="lark-app" id="demoApp">
+          <div class="lark-rail">
+            <div class="lark-avatar" title="Tài khoản Lark">V</div>
+            <div class="rail-ico" title="Messenger">
+              <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Chat</span>
+            </div>
+            <div class="rail-ico active-doc" title="Docs">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="14" y2="17"/></svg>
+              <span>Docs</span>
+            </div>
+            <div class="rail-ico" title="Calendar">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              <span>Lịch</span>
+            </div>
+            <div class="rail-ico" title="Base">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+              <span>Base</span>
+            </div>
+            <div class="rail-ico" title="Tasks">
+              <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <span>Tasks</span>
+            </div>
+            <div class="rail-sep"></div>
+            <div class="rail-ico dola-btn" id="demoDolaBtn" title="Mở Dola AI">
+              <img src="assets/dola-logo.png" alt="Dola">
+              <span>Dola</span>
+            </div>
+          </div>
+
+          <div class="lark-main">
+            <div class="lark-topbar">
+              <div class="lark-top-left">
+                <div class="lark-nav-arrows"><span>‹</span><span>›</span></div>
+                <div class="lark-doc-badge"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg></div>
+                <div class="lark-doc-crumb"><span>My Space / </span>Ghi chú họp Tổng kết Quý 4 <span class="lark-saved">· Đã lưu</span></div>
+              </div>
+              <div class="lark-search">Tìm kiếm (Ctrl+K)</div>
+              <div class="lark-top-right">
+                <div class="lark-collab"><span>H</span><span>M</span><span>T</span></div>
+                <div class="lark-ask-dola-btn" id="demoTopDolaBtn"><img src="assets/dola-logo.png" alt="Dola">Ask Dola</div>
+                <div class="lark-share-btn">Chia sẻ</div>
+              </div>
+            </div>
+
+            <div class="lark-formatbar">
+              <span>H1</span><span>H2</span><span class="sep"></span>
+              <strong>B</strong><em>I</em><u>U</u><span class="sep"></span>
+              <span>• Danh sách</span><span>☐ Checklist</span><span>▦ Bảng</span>
+            </div>
+
+            <div class="lark-workspace">
+              <div class="lark-doc">
+                <div class="doc-h">Ghi chú họp chuẩn bị Tổng kết Quý 4</div>
+                <div class="doc-meta"><span>Hương (Hành chính)</span><span>·</span><span>Cập nhật 09:30 hôm nay</span></div>
+                <div class="doc-callout">Ghi chú nhanh cuộc họp ban tổ chức — cần gửi thông báo cho toàn công ty trước 16:00.</div>
+                <div class="doc-lines">
+                  <p><strong>Thời gian &amp; Địa điểm:</strong> Thứ Sáu tuần này, 15:00 – 17:30 tại Hội trường tầng 5 (đã giữ phòng). Trang phục lịch sự, thoải mái.</p>
+                  <p><strong>Hậu cần &amp; Tiệc trà:</strong> <span class="lark-mention">@Hương</span> chốt lại số lượng bánh nước trước 14:00 thứ Tư. Hiện vẫn <strong>chưa có báo giá</strong> từ bên cung cấp.</p>
+                  <p><strong>Nội dung &amp; Kỹ thuật:</strong> <span class="lark-mention">@Minh</span> gom slide báo cáo của các phòng ban trước thứ Năm. <span class="lark-mention">@Tuấn (IT)</span> kiểm tra micro và máy chiếu sáng thứ Sáu.</p>
+                </div>
+              </div>
+
+              <div class="dola-pane">
+                <div class="dola-pane-head">
+                  <img src="assets/dola-logo.png" alt="Dola">
+                  <span>Dola AI</span>
+                  <span class="sub">Ask Dola · Lark Docs</span>
+                </div>
+                <div class="dola-chat" id="demoChatScroll">
+                  <!-- Turn 1: Summarize long notes + flag missing info -->
+                  <div class="d-block" id="demoTurn1">
+                    <div class="d-msg-user show">Tóm tắt ghi chú này thành 3 ý chính (đã chốt / việc cần làm / thông tin còn thiếu).</div>
+                    <div class="d-thinking" id="demoThink1"><span>Dola đang đọc tài liệu</span><span class="d-dots"><i></i><i></i><i></i></span></div>
+                    <div class="d-reply" id="demoReply1">
+                      <div class="d-reply-sum"><strong>Tóm tắt nhanh Tổng kết Quý 4:</strong></div>
+                      <div class="d-task show"><span><strong>Đã chốt:</strong> 15:00–17:30 Thứ Sáu · Hội trường tầng 5</span><em>Xong</em></div>
+                      <div class="d-task show"><span><strong>Cần chuẩn bị:</strong> Tiệc trà, slide các phòng ban, test âm thanh</span><em>3 nhóm</em></div>
+                      <div class="d-task show"><span><strong>Còn thiếu:</strong> Chưa có báo giá tiệc trà từ nhà cung cấp</span><em class="warn">Cần bổ sung</em></div>
+                    </div>
+                  </div>
+
+                  <!-- Turn 2: Draft company-wide announcement -->
+                  <div class="d-block" id="demoTurn2">
+                    <div class="d-msg-user show">Dựa trên thông tin đã chốt, viết giúp 1 thông báo ngắn gọn, thân thiện gửi toàn công ty.</div>
+                    <div class="d-thinking" id="demoThink2"><span>Dola đang soạn thông báo</span><span class="d-dots"><i></i><i></i><i></i></span></div>
+                    <div class="d-reply" id="demoReply2">
+                      <div class="d-reply-sum"><strong>Bản nháp thông báo gửi toàn công ty:</strong></div>
+                      <div class="d-email-box">
+                        <strong>Thư mời: Buổi Tổng kết Quý 4</strong><br>
+                        Chào cả nhà, mời anh chị em tham gia buổi Tổng kết Quý 4 vào <strong>15:00 – 17:30 Thứ Sáu tuần này</strong> tại <strong>Hội trường tầng 5</strong>.<br>
+                        Trang phục: Lịch sự, thoải mái. Hẹn gặp cả nhà đông đủ nhé!
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Turn 3: Build assignment table + Create Tasks -->
+                  <div class="d-block" id="demoTurn3">
+                    <div class="d-msg-user show">Tách các đầu việc còn lại thành bảng phân công để tôi giao việc ngay trên Lark.</div>
+                    <div class="d-thinking" id="demoThink3"><span>Dola đang lập bảng phân công</span><span class="d-dots"><i></i><i></i><i></i></span></div>
+                    <div class="d-reply" id="demoReply3">
+                      <table class="d-mini-table">
+                        <thead><tr><th>Đầu việc</th><th>Phụ trách</th><th>Hạn chót</th></tr></thead>
+                        <tbody>
+                          <tr><td>Chốt báo giá &amp; số lượng tiệc trà</td><td><strong>Hương</strong></td><td>14:00 Thứ Tư</td></tr>
+                          <tr><td>Gom slide các phòng ban</td><td><strong>Minh</strong></td><td>Thứ Năm</td></tr>
+                          <tr><td>Kiểm tra micro &amp; máy chiếu</td><td><strong>Tuấn (IT)</strong></td><td>Sáng Thứ Sáu</td></tr>
+                        </tbody>
+                      </table>
+                      <div class="d-create-btn" id="demoCreateBtn">+ Tạo 3 đầu việc trong Lark Tasks</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="dola-composer">
+                  <div class="d-sources-row">
+                    <div class="d-context-chip" id="demoChip1">Docs · Ghi chú họp Tổng kết Quý 4</div>
+                  </div>
+                  <div class="d-input-row">
+                    <div class="d-input-text placeholder" id="demoInputText">Bấm ▶ Phát demo để xem Dola xử lý 3 bước...</div>
+                    <div class="d-send-btn" id="demoSendBtn">↑</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lark-toast-banner" id="demoToast">✓ Đã tạo 3 đầu việc vào Lark Tasks (Hương, Minh, Tuấn)</div>
+          <div class="demo-cursor" id="demoCursor"></div>
+        </div>
+
+        <div class="demo-controls">
+          <button class="demo-play-btn" type="button" id="demoPlayBtn">▶ Phát demo</button>
+          <div class="demo-scrubber" id="demoScrubber"><div class="demo-scrubber-fill" id="demoScrubberFill"></div></div>
+          <div class="demo-time" id="demoTime">0:00 / 0:42</div>
+          <button class="demo-replay-btn" type="button" id="demoReplayBtn">↻ Xem lại</button>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">06 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 07: CROSS-FUNCTIONAL ROLES & USE CASES -->
+  <section class="slide" id="slide-7" data-section="Phần 2 · Ứng dụng theo vai trò" aria-label="Slide 7 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Ứng dụng rộng theo nhiều vai trò &amp; lĩnh vực</div>
+      <h2>Dola hỗ trợ những đầu việc nào trong công việc hàng ngày?</h2>
+    </header>
+    <div class="slide-body stack">
+      <div class="grid-4" style="flex:1;">
+        <article class="visual-card nobg-media anim d2">
+          <div class="visual-card-media"><img src="assets/card-sales-nobg.png" alt="Minh họa Quản lý và Điều phối dự án"></div>
+          <div class="visual-card-body">
+            <span class="tag">Quản lý · Trưởng nhóm · PM</span>
+            <h3>Nắm tiến độ &amp; điều phối</h3>
+            <ul>
+              <li>Gom cập nhật từ nhiều nhóm chat, biên bản họp thành tóm tắt 3–5 dòng.</li>
+              <li>Rà nhanh đầu việc đang trễ hạn hoặc còn trống người phụ trách.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="visual-card nobg-media anim d3">
+          <div class="visual-card-media"><img src="assets/card-ask-nobg.png" alt="Minh họa Nhân sự, Hành chính và Pháp chế"></div>
+          <div class="visual-card-body">
+            <span class="tag">Nhân sự · Hành chính · Pháp chế</span>
+            <h3>Tài liệu, quy trình &amp; thông báo</h3>
+            <ul>
+              <li>Tra cứu nhanh chính sách, quy định nội bộ đang lưu trên Lark Docs/Wiki.</li>
+              <li>Tóm tắt văn bản dài và nháp nhanh thông báo, JD hoặc biểu mẫu.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="visual-card nobg-media anim d4">
+          <div class="visual-card-media"><img src="assets/card-mkt-nobg.png" alt="Minh họa Kinh doanh, CSKH và Truyền thông"></div>
+          <div class="visual-card-body">
+            <span class="tag">Kinh doanh · CSKH · Truyền thông</span>
+            <h3>Khách hàng &amp; nội dung</h3>
+            <ul>
+              <li>Rút gọn lịch sử trao đổi dài trước khi gọi khách, tách rõ yêu cầu khách nêu.</li>
+              <li>Từ ghi chú hoặc brief nháp nhanh email xác nhận, bài viết theo từng kênh.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="visual-card nobg-media anim d5">
+          <div class="visual-card-media"><img src="assets/card-it-nobg.png" alt="Minh họa Vận hành, Tài chính và Kỹ thuật"></div>
+          <div class="visual-card-body">
+            <span class="tag">Vận hành · Tài chính · Kỹ thuật</span>
+            <h3>Số liệu, kiểm tra &amp; hướng dẫn</h3>
+            <ul>
+              <li>Đọc bảng dữ liệu trên Base để lọc dòng bất thường hoặc còn thiếu thông tin.</li>
+              <li>Sàng lọc yêu cầu hỗ trợ thiếu ý và chuyển lỗi lặp lại thành bài hướng dẫn.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+      <div class="takeaway anim d5">Điểm chung ở mọi vai trò: Dola hỗ trợ bước đọc gom và dựng bản nháp ban đầu; phần đánh giá chuyên môn và chốt cuối vẫn do mình quyết định.</div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">07 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 08: PROMPTING FORMULA -->
+  <section class="slide" id="slide-8" data-section="Phần 3 · Cách ra lệnh hiệu quả" aria-label="Slide 8 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Công thức 3 ý dễ nhớ</div>
+      <h2>Nói với Dola thế nào để ra kết quả dùng được ngay?</h2>
+    </header>
+    <div class="slide-body stack">
+      <div class="formula-bar anim d2">
+        <div class="formula-step">
+          <b>01</b>
+          <div><h3>Nguồn nào</h3><p>Chỉ rõ file Docs, bảng Base hay đoạn tin nhắn cần đọc.</p></div>
+        </div>
+        <div class="formula-step">
+          <b>02</b>
+          <div><h3>Ai đọc &amp; mấy dòng</h3><p>Nêu rõ người nhận (sếp, khách, nhóm) và định dạng gọn gàng.</p></div>
+        </div>
+        <div class="formula-step">
+          <b>03</b>
+          <div><h3>Thiếu thì báo rõ</h3><p>Dặn AI liệt kê dữ liệu còn thiếu, không tự suy đoán nguyên nhân.</p></div>
+        </div>
+      </div>
+      <div class="comparison">
+        <div class="compare-side anim d3">
+          <div>
+            <div class="compare-label">Hỏi chung chung</div>
+            <h3>“Tóm tắt giúp bảng đơn hàng.”</h3>
+          </div>
+          <div class="soft-box rose">Kết quả thường dài lan man, hoặc chỉ trả đúng một câu chung chung: <em>“Đơn hàng tuần này giảm.”</em></div>
+          <div class="compare-end">Người đọc vẫn phải mở lại bảng để tự tính mức giảm và tự nghĩ bước kiểm tra tiếp theo.</div>
+        </div>
+        <div class="compare-side after anim d4">
+          <div class="prompt-head">
+            <div class="card-head-visual">
+              <img src="assets/dola-logo.png" alt="Dola AI">
+              <div>
+                <div class="compare-label" style="margin-bottom:2px;">Hỏi cụ thể (Tuần trước 100 · Tuần này 80)</div>
+                <h3>Ra lệnh rõ khuôn đầu ra</h3>
+              </div>
+            </div>
+            <button class="copy-prompt" type="button" data-copy="promptSlide8">Sao chép mẫu</button>
+          </div>
+          <div class="prompt-box" style="padding:15px 18px;font-size:17px;" id="promptSlide8">Từ bảng Base Đơn hàng tuần 51–52 (tuần trước 100 đơn, tuần này 80 đơn), viết 2 dòng gửi trưởng nhóm: giảm bao nhiêu và cần kiểm tra thêm gì. Thiếu dữ liệu thì ghi rõ, không tự đoán.</div>
+          <div class="soft-box mint"><strong>Kết quả:</strong> Giảm 20 đơn (20%). Cần đối chiếu thêm lượt xem và tồn kho để xác định nguyên nhân.</div>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">08 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 09: PERMISSIONS & SECURITY -->
+  <section class="slide" id="slide-9" data-section="Phần 3 · Phân quyền & Bảo mật" aria-label="Slide 9 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Giải đáp nỗi lo phổ biến nhất</div>
+      <h2>Phân quyền &amp; bảo mật dữ liệu khi dùng Dola trong Lark</h2>
+    </header>
+    <div class="slide-body split wide-left">
+      <div class="faq-list anim d2" style="justify-content:center;">
+        <div class="faq-card">
+          <div class="faq-q">1. Người khác hỏi Dola có đọc được tài liệu mật hay file riêng của tôi không?</div>
+          <div class="faq-a"><strong>Không.</strong> Dola tuân thủ chặt chẽ phân quyền hiện có của Lark — tài khoản nào có quyền xem file/nhóm chat nào thì Dola chỉ tìm đúng trong phạm vi đó.</div>
+        </div>
+        <div class="faq-card">
+          <div class="faq-q">2. Dola có tự ý đọc lén tin nhắn cá nhân rồi chia sẻ cho người khác không?</div>
+          <div class="faq-a"><strong>Không.</strong> Phiên làm việc của ai chỉ phục vụ riêng người đó; Dola chỉ tổng hợp những nguồn bạn chủ động chỉ định hoặc thuộc quyền truy cập của bạn.</div>
+        </div>
+        <div class="faq-card">
+          <div class="faq-q">3. Dữ liệu nội bộ công ty có bị lộ ra ngoài như khi dán lên web AI công khai không?</div>
+          <div class="faq-a"><strong>An toàn hơn nhiều</strong> so với việc nhân sự tự copy tài liệu nội bộ dán sang tài khoản AI cá nhân bên ngoài; dữ liệu vẫn nằm trong khung quản trị của doanh nghiệp trên Lark.</div>
+        </div>
+      </div>
+      <div class="stack anim d3">
+        <figure class="figure" style="flex:1;background:#f4eeff;">
+          <img src="assets/dola-trust-shield.jpg" alt="Biểu tượng khiên bảo mật và kiểm soát phân quyền của Dola trong Lark" style="object-fit:contain;background:#f4eeff;">
+          <figcaption><b>Nguyên tắc cốt lõi:</b> Bạn có quyền xem gì trong Lark → Dola chỉ thấy đúng chừng đó.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">09 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 10: AUTOMATION -->
+  <section class="slide" id="slide-10" data-section="Phần 4 · Tự động hóa & Lưu ý" aria-label="Slide 10 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Tự động hóa có chọn lọc</div>
+      <h2>Khi nào nên dùng thủ công, khi nào nên cài Tự động hóa?</h2>
+    </header>
+    <div class="slide-body split wide-visual">
+      <div class="stack anim d2" style="justify-content:space-between;">
+        <div class="rows">
+          <div class="row-card">
+            <span class="num">01</span>
+            <div><h3>Thử thủ công trước cho chuẩn mẫu</h3><p>Làm tay với Dola vài lần để chắc chắn bố cục và câu chữ đầu ra đúng với nhu cầu thực tế.</p></div>
+          </div>
+          <div class="row-card">
+            <span class="num">02</span>
+            <div><h3>Tách quy tắc lọc và phần AI</h3><p>Hệ thống tự lọc theo điều kiện cố định (ví dụ: tồn kho dưới ngưỡng), AI chỉ viết bản tin ngắn 3–5 dòng.</p></div>
+          </div>
+          <div class="row-card">
+            <span class="num">03</span>
+            <div><h3>Gửi đúng người nhận cụ thể</h3><p>Chỉ đẩy thông báo tới người trực xử lý, tránh bắn tin tự động tràn lan vào nhóm chung.</p></div>
+          </div>
+        </div>
+        <div class="mini-flow"><span>Bảng dữ liệu Base</span><i>→</i><span>Điều kiện lọc cố định</span><i>→</i><span>AI viết tóm tắt</span><i>→</i><span>Gửi người trực</span></div>
+      </div>
+      <figure class="figure anim d3">
+        <img src="assets/lark-automation-ai.png" alt="Minh họa luồng tự động hóa kết hợp điều kiện lọc và AI trong Lark">
+        <figcaption><b>Minh họa luồng tự động trong Lark:</b> Quy tắc điều kiện đi trước, bước AI tóm tắt và gửi thông báo đi sau.</figcaption>
+      </figure>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">10 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 11: VERIFICATION -->
+  <section class="slide" id="slide-11" data-section="Phần 4 · Tự động hóa & Lưu ý" aria-label="Slide 11 trên 12" aria-hidden="true">
+    <header class="slide-header anim d1">
+      <div class="eyebrow">Kiểm chứng kết quả đầu ra</div>
+      <h2>Dola làm tốt gì &amp; 4 điểm luôn cần rà lại</h2>
+    </header>
+    <div class="slide-body stack" style="justify-content:space-between;">
+      <div class="grid-2" style="height:auto;">
+        <div class="card mint-card anim d2">
+          <div class="card-head-visual">
+            <img src="assets/dola-logo.png" alt="Dola AI">
+            <div>
+              <span class="tag mint" style="margin-bottom:4px;">Nên nhờ Dola</span>
+              <h3>Đọc gom &amp; dựng bản nháp nhanh</h3>
+            </div>
+          </div>
+          <p>Tóm tắt tài liệu dài, tách đầu việc sau họp, phác góc nội dung, soạn khung email và chỉ ra các thông tin còn thiếu.</p>
+        </div>
+        <div class="card rose-card anim d3">
+          <div class="card-head-visual">
+            <img src="assets/lark-logo.png" alt="Lark" style="border-radius:12px;padding:6px;background:#fff;">
+            <div>
+              <span class="tag rose" style="margin-bottom:4px;">Không phó mặc cho AI</span>
+              <h3>Quyết định &amp; cam kết cuối cùng</h3>
+            </div>
+          </div>
+          <p>Gửi thẳng báo giá hoặc thông báo ra ngoài khi chưa đọc lại, tự kết luận nguyên nhân kinh doanh khi thiếu số liệu đối chiếu.</p>
+        </div>
+      </div>
+      <div class="check-pills anim d4">
+        <div class="check-pill"><strong>1. Đúng nguồn &amp; kỳ báo cáo</strong>Tránh so nhầm kỳ hoặc nhầm định nghĩa chỉ số (VD: doanh thu trước hoàn vs. sau hoàn).</div>
+        <div class="check-pill"><strong>2. Đúng số, tên &amp; mức cam kết</strong>Đọc kỹ giá, ngày hẹn, tên khách — tránh đổi “xem lại thứ Sáu” thành “chốt thứ Sáu”.</div>
+        <div class="check-pill"><strong>3. Đúng người nhận</strong>Kiểm tra lại trước khi chia sẻ kết quả tóm tắt sang nhóm đông người hoặc khách hàng.</div>
+        <div class="check-pill"><strong>4. Người duyệt cuối là mình</strong>Coi Dola như trợ lý làm nháp nhanh — người phụ trách là người chốt bản cuối.</div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">11 / 12</span></div>
+  </section>
+
+  <!-- SLIDE 12: CLOSING Q&A -->
+  <section class="slide closing" id="slide-12" data-section="Phần 4 · Hỏi đáp" aria-label="Slide 12 trên 12" aria-hidden="true">
+    <div class="closing-main">
+      <div class="closing-intro anim d1">
+        <div class="eyebrow">Tóm gọn &amp; Trao đổi</div>
+        <h1>Nháp nhanh hơn,<br><span class="accent">quyết định rõ hơn</span></h1>
+        <p>Dola giúp gom thông tin và dựng bản nháp đầu tiên ngay trong Lark — còn góc nhìn chuyên môn và bước kiểm chứng cuối vẫn nằm ở mình.</p>
+        <div class="open-question anim d2">
+          <span class="label">TRAO ĐỔI MỞ CÙNG CÁC TEAM</span>
+          <p>Trong công việc hàng ngày ở team mình, có đầu việc lặp lại nào bạn thấy tốn thời gian nhất và muốn thử xem Dola có phụ được không?</p>
+        </div>
+      </div>
+      <div class="qa-card anim d3">
+        <b>Q&amp;A</b>
+        <p>Mọi người cứ thoải mái đặt câu hỏi về cách mở Dola, quyền truy cập hoặc các tình huống thực tế của nhóm mình nhé.</p>
+        <figure class="figure cover-img" style="height:185px;">
+          <img src="assets/lark-og.jpg" alt="Lark Workspace">
+        </figure>
+      </div>
+    </div>
+    <div class="slide-footer"><span>DOLA AI × LARK</span><span class="page-num">12 / 12</span></div>
+  </section>
+
+  <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+</main>
+
+<nav class="nav-controls" aria-label="Điều khiển trình chiếu">
+  <button class="nav-btn" id="prevBtn" aria-label="Slide trước" title="Slide trước (←)">←</button>
+  <span class="slide-counter" aria-live="polite"><span id="current">1</span> / <span id="total">12</span></span>
+  <button class="nav-btn" id="nextBtn" aria-label="Slide tiếp" title="Slide tiếp (→)">→</button>
+  <button class="nav-btn" id="fullscreenBtn" aria-label="Toàn màn hình" title="Toàn màn hình (F)">⛶</button>
+</nav>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="presentation.js"></script>
+</body>
+</html>
